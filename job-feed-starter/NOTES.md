@@ -1,0 +1,9 @@
+- Fixed city alias lookup to be case-insensitive and whitespace-safe.
+- Fixed experience parsing to use the lowest number in a range (e.g. 0-2).
+- Fixed duplicate detection by normalizing company, title and city before comparison.
+- Fresher eligibility now correctly includes roles accepting 0 or 1 years.
+- Added newest-first `search(jobs, city=None, role_contains=None, fresher_only=True)` filtering.
+- Built a mobile-first frontend with city filtering, role search and external role links.
+- Frontend reads the supplied `data/jobs.json`; no extra backend or framework was needed.
+- Kept the supplied tests unchanged; all 3 pass locally.
+- Discarded a framework-heavy frontend/API approach as unnecessary for this static feed.

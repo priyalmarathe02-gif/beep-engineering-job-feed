@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#11110f">
+  <title>FirstStep — Early-career roles</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">f.</span> firststep</a><span class="top-note">A better start to your career</span></header>
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> EARLY-CAREER JOB FEED</div>
+      <h1>Your next chapter<br><em>starts here.</em></h1>
+      <p class="intro">Thoughtful opportunities for people at the beginning of their careers. No noise, just your next step.</p>
+      <div class="stats"><div><strong id="total-count">—</strong><span>Fresher-friendly roles</span></div><div class="stat-divider"></div><div><strong>325</strong><span>Posts reviewed</span></div></div>
+    </section>
+    <section class="feed-section">
+      <div class="section-head"><div><div class="eyebrow muted">THE OPPORTUNITIES</div><h2>Find your fit.</h2></div><span class="updated">Updated from the job feed</span></div>
+      <div class="filters">
+        <label class="searchbox"><span class="search-icon">⌕</span><input id="search" type="search" placeholder="Search roles, e.g. analyst" autocomplete="off"></label>
+        <label class="citybox"><span class="sr-only">Filter by city</span><select id="city"><option value="">All cities</option></select></label>
+      </div>
+      <div class="result-line"><span id="result-count">Loading roles…</span><button id="clear" type="button">Clear filters ↗</button></div>
+      <div id="jobs" class="job-list" aria-live="polite"></div>
+      <div id="empty" class="empty" hidden><span class="empty-icon">⌕</span><h3>No roles found</h3><p>Try another title or choose a different city.</p></div>
+      <p class="disclaimer">Fictional sample listings provided for the Beep engineering task.</p>
+    </section>
+  </main>
+  <footer><span class="brand"><span class="brand-mark">f.</span> firststep</span><span>Make the first move.</span></footer>
+  <script src="app.js"></script>
+</body></html>

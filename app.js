@@ -13,9 +13,16 @@ function normalizeCity(value) {
 }
 function isFresher(job) {
   const exp = String(job.experience || "").toLowerCase();
+
   if (exp.includes("fresher") || exp.includes("intern")) return true;
+
   const numbers = exp.match(/\d+/g);
-  return !!numbers && Math.min(...numbers.map(Number)) <= 1;
+  if (!numbers) return false;
+
+  const values = numbers.map(Number);
+
+  // For ranges, the maximum experience must be 1 year or less.
+  return Math.max(...values) <= 1;
 }
 function dedupe(jobs) {
   const seen = new Set();
